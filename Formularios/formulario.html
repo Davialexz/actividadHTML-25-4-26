@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registro de Usuario
+
+    </h1>
+
+    <form method="post">
+        <fieldset>
+            <legend>Registro de Usuario</legend>
+
+            <label for="">Nombre: </label><input placeholder="Escriba su nombre" id="Nombre" type="text" required maxlength="24" minlength="3">
+            <br>
+            <label for="apellido">apellido:</label><input placeholder="Escriba su apellido"
+            id="apellido" type="text"required  maxlength="24" minlength="3">
+            <br>
+            <label for="edad">edad: </label><input step="3" id="edad" type="number" name="edad" min="1" max="90">
+            <label for="">Fecha de nacimiento</label><input type="date"><label for="">hora de nacimiento</label><input type="time">
+            <br>
+            <label for="">Color</label><input type="color">
+            <br>
+            <label for="">Sexo</label><br>
+            <label for="">Masculinpo</label> <input type="radio" name="Sexo">
+            <label for="">Femenino</label> <input type="radio" name="Sexo">
+            <br>
+            <label for="">musica favorita;</label>
+            <label for="">eletronica</label><input type="checkbox">
+             <label for="">funk</label><input type="checkbox">
+              <label for="">phonk</label><input type="checkbox">
+            <br>
+            <label for="apellido">apellido:</label><input placeholder="Escriba su apellido"
+            id="apellido" type="email"required ">
+            <label for="">importa tu foto:</label><input type="file" accept="jpg">
+            <br>
+            <input type="hidden">
+            <br>
+            <label for="">contraseña:</label><input type="password">
+              
+        </fieldset>
+        <button type="submit">enviar</button>
+    </form>
+</body>
+</html>
